@@ -7,7 +7,7 @@
 **생길 문제는 미리 막고, 고친 과정은 글로 남깁니다.**<br>
 SSAFY 15기 부울경 · 1년 동안 팀 프로젝트에서 팀장, 백엔드, AI, 프론트엔드, 인프라를 맡았습니다.
 
-<a href="https://jinmiri-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/웹으로_보기-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="웹으로 보기"></a>
+<a href="https://jinmiri-dev.github.io/portfolio/"><img src="https://img.shields.io/badge/포트폴리오_사이트-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="웹으로 보기"></a>
 <a href="./진미리_포트폴리오.pdf"><img src="https://img.shields.io/badge/PDF_내려받기-E11D48?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="PDF"></a>
 <a href="https://velog.io/@bara0121"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white" alt="Velog"></a>
 <a href="https://www.linkedin.com/in/미리-진"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -29,7 +29,7 @@ SSAFY 15기 부울경 · 1년 동안 팀 프로젝트에서 팀장, 백엔드, A
 
 <table>
 <tr>
-<td width="38%"><img src="pages/04.jpg" alt="Pick & Go"></td>
+<td width="38%"><img src="assets/pg_home.jpg" alt="Pick & Go"></td>
 <td>
 
 ### 🎬 Pick & Go
@@ -47,7 +47,7 @@ SSAFY 15기 부울경 · 1년 동안 팀 프로젝트에서 팀장, 백엔드, A
 </td>
 </tr>
 <tr>
-<td><img src="pages/05.jpg" alt="주차바로"></td>
+<td><img src="assets/still_juchabaro.jpg" alt="주차바로"></td>
 <td>
 
 ### 🚗 주차바로
@@ -65,7 +65,7 @@ SSAFY 15기 부울경 · 1년 동안 팀 프로젝트에서 팀장, 백엔드, A
 </td>
 </tr>
 <tr>
-<td><img src="pages/08.jpg" alt="GABOLLE"></td>
+<td><img src="assets/still_gabolle.jpg" alt="GABOLLE"></td>
 <td>
 
 ### 🧳 GABOLLE (가볼래)
@@ -83,7 +83,7 @@ SSAFY 15기 부울경 · 1년 동안 팀 프로젝트에서 팀장, 백엔드, A
 </td>
 </tr>
 <tr>
-<td><img src="pages/11.jpg" alt="쿠킹테이블"></td>
+<td><img src="assets/still_cookingtable.jpg" alt="쿠킹테이블"></td>
 <td>
 
 ### 🍳 쿠킹테이블
